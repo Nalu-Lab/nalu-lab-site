@@ -25,7 +25,24 @@ def word(text, cls, color="var(--blue)"):
     return f'<svg class="{cls}" viewBox="0 0 {w} 7" fill="{color}" aria-hidden="true">{"".join(rects)}</svg>'
 
 root = Path(__file__).resolve().parent.parent
-page = (root / 'tools/page.html').read_text()
-page = page.replace('{{WORD_SMALL}}', word('nalu lab', 'word')).replace('{{WORD_BIG}}', word('nalu lab', 'big-word'))
-(root / 'public/index.html').write_text(page)
-print('wrote public/index.html')
+import sys; sys.path.insert(0, str(root / 'tools'))
+from zh import ZH
+
+base = (root / 'tools/page.html').read_text()
+base = base.replace('{{WORD_SMALL}}', word('nalu lab', 'word')).replace('{{WORD_BIG}}', word('nalu lab', 'big-word'))
+
+def page(lang, url, home, switch):
+    return (base.replace('{{LANG}}', lang).replace('{{URL}}', url).replace('{{HOME}}', home)
+            .replace('{{LANG_SWITCH}}', switch))
+
+en = page('en', 'https://nalu-lab.com/', '/', '<a class="lang" href="/zh/" lang="zh-CN">中文</a>')
+zh = page('zh-CN', 'https://nalu-lab.com/zh/', '/zh/', '<a class="lang" href="/" lang="en">EN</a>')
+missing = [k for k in ZH if k not in zh]
+if missing:
+    sys.exit('zh.py strings not found in page.html:\n' + '\n'.join(missing))
+for k, v in ZH.items():
+    zh = zh.replace(k, v)
+(root / 'public/index.html').write_text(en)
+(root / 'public/zh').mkdir(exist_ok=True)
+(root / 'public/zh/index.html').write_text(zh)
+print('wrote public/index.html and public/zh/index.html')

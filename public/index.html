@@ -9,7 +9,9 @@
 <meta property="og:title" content="Nalu Lab">
 <meta property="og:description" content="Tools for people who work with AI agents every day: Shifu and Nalu.">
 <meta property="og:url" content="https://nalu-lab.com/">
-<link rel="icon" href="nalu-mark.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="en" href="https://nalu-lab.com/">
+<link rel="alternate" hreflang="zh-CN" href="https://nalu-lab.com/zh/">
+<link rel="icon" href="/nalu-mark.svg" type="image/svg+xml">
 <style>
   /* Same tokens as the Nalu site: warm paper, black ink, grey second lines, stone panels, one blue. */
   :root {
@@ -37,6 +39,8 @@
   .pill { display: inline-flex; align-items: center; justify-content: center; min-height: 34px; padding: 0 16px; border-radius: 999px; background: var(--ink); color: var(--paper); font-size: var(--s); font-weight: 500; white-space: nowrap; transition: opacity 160ms ease-out; }
   .pill:hover { opacity: .82; }
   nav .pill { color: var(--paper); }
+  .lang { min-height: 28px; padding: 0 12px; border-radius: 999px; border: 1px solid var(--line); display: inline-flex; align-items: center; transition: border-color 160ms ease-out, color 160ms ease-out; }
+  .lang:hover { border-color: var(--ink); }
   .text-link { border-bottom: 1px solid var(--line); transition: border-color 160ms ease-out; }
   .text-link:hover { border-color: var(--ink); }
 
@@ -78,7 +82,7 @@
 
   @media (max-width: 760px) {
     .wrap { padding: 0 20px; }
-    nav a:not(.pill) { display: none; }
+    nav a:not(.pill):not(.lang) { display: none; }
     .hero { padding-top: 56px; }
     .hero h1 { font-size: 32px; }
     .section { padding-top: 96px; }
@@ -97,6 +101,7 @@
       <a href="#products">Products</a>
       <a href="https://github.com/Nalu-Lab">GitHub</a>
       <a class="pill" href="mailto:hello@nalu-lab.com">Contact us</a>
+      <a class="lang" href="/zh/" lang="zh-CN">中文</a>
     </nav>
   </header>
 
@@ -124,7 +129,7 @@
       <h2>Two tools</h2>
       <div class="products">
         <article class="product">
-          <div class="tile"><img src="shifu-icon.png" alt="" width="112" height="112"></div>
+          <div class="tile"><img src="/shifu-icon.png" alt="" width="112" height="112"></div>
           <p class="caption" style="font-size:var(--s);color:var(--grey)">For your Mac</p>
           <h3>Shifu</h3>
           <p class="line">Run more agents, worry less.</p>
