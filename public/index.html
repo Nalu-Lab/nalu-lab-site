@@ -65,6 +65,13 @@
 
   .about-body { display: grid; gap: 16px; max-width: 64ch; color: var(--ink-2); }
   .about-body .text-link { color: var(--ink); }
+  .ways { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+  .ways a { height: 100%; display: grid; gap: 4px; align-content: start; padding: 20px; border-radius: calc(var(--r) + 6px); background: var(--stone); transition: background 160ms ease-out; }
+  .ways a:hover { background: #e9e6e0; }
+  .ways .px { width: 8px; height: 8px; border-radius: 2px; background: var(--blue); margin-bottom: 10px; }
+  .ways strong { font-size: var(--b); font-weight: 600; }
+  .ways span:not(.px) { font-size: var(--s); color: var(--ink); overflow-wrap: anywhere; }
+  .ways em { font-style: normal; font-size: var(--s); color: var(--grey); line-height: 1.6; }
   .beliefs { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
   .beliefs li { padding-top: 16px; border-top: 1px solid var(--line); display: grid; gap: 6px; }
   .beliefs .px { width: 8px; height: 8px; border-radius: 2px; background: var(--blue); margin-bottom: 6px; }
@@ -87,6 +94,7 @@
     .hero h1 { font-size: 32px; }
     .section { padding-top: 96px; }
     .products, .beliefs { grid-template-columns: 1fr; }
+    .ways { grid-template-columns: 1fr 1fr; }
     .tile { height: 220px; }
   }
 </style>
@@ -100,7 +108,7 @@
       <a href="#about">About</a>
       <a href="#products">Products</a>
       <a href="https://github.com/Nalu-Lab">GitHub</a>
-      <a class="pill" href="mailto:hello@nalu-lab.com">Contact us</a>
+      <a class="pill" href="#contact">Contact us</a>
       <a class="lang" href="/zh/" lang="zh-CN">中文</a>
     </nav>
   </header>
@@ -112,7 +120,7 @@
       <p>Agents now write code, research and draft for us. The hard part is everything around them: keeping track of several at once, and getting yours to work with someone else's. Nalu Lab builds the tools for that part.</p>
       <div class="hero-actions">
         <a class="pill" href="#products">See what we make</a>
-        <a class="text-link" href="mailto:hello@nalu-lab.com">Contact us</a>
+        <a class="text-link" href="#contact">Contact us</a>
       </div>
     </section>
 
@@ -155,11 +163,20 @@
         <li><span class="px"></span><h3>Local first</h3><p>Your models and keys stay on your machine. Our tools never hold your model accounts.</p></li>
       </ul>
     </section>
+    <section class="section" id="contact">
+      <h2>Contact us</h2>
+      <ul class="ways">
+        <li><a href="mailto:hello@nalu-lab.com"><span class="px"></span><strong>Email</strong><span>hello@nalu-lab.com</span><em>For anything: questions, feedback, working together.</em></a></li>
+        <li><a href="https://x.com/linyutai120479"><span class="px"></span><strong>X</strong><span>@linyutai120479</span><em>Follow along and message Eddie.</em></a></li>
+        <li><a href="https://github.com/Nalu-Lab/shifu/issues"><span class="px"></span><strong>GitHub</strong><span>Nalu-Lab/shifu issues</span><em>Report a bug or ask for a feature.</em></a></li>
+        <li><a href="https://yutailin.com"><span class="px"></span><strong>Eddie's page</strong><span>yutailin.com</span><em>Who's behind Nalu Lab.</em></a></li>
+      </ul>
+    </section>
   </main>
 
   <footer>
     <span>© 2026 Nalu Lab</span>
-    <span><a href="mailto:hello@nalu-lab.com">Contact us</a> · <a href="https://github.com/Nalu-Lab">GitHub</a> · <a href="https://yutailin.com">Eddie</a></span>
+    <span><a href="mailto:hello@nalu-lab.com">hello@nalu-lab.com</a> · <a href="https://github.com/Nalu-Lab">GitHub</a> · <a href="https://yutailin.com">Eddie</a></span>
   </footer>
 </div>
 <script>

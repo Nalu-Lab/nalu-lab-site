@@ -65,6 +65,13 @@
 
   .about-body { display: grid; gap: 16px; max-width: 64ch; color: var(--ink-2); }
   .about-body .text-link { color: var(--ink); }
+  .ways { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+  .ways a { height: 100%; display: grid; gap: 4px; align-content: start; padding: 20px; border-radius: calc(var(--r) + 6px); background: var(--stone); transition: background 160ms ease-out; }
+  .ways a:hover { background: #e9e6e0; }
+  .ways .px { width: 8px; height: 8px; border-radius: 2px; background: var(--blue); margin-bottom: 10px; }
+  .ways strong { font-size: var(--b); font-weight: 600; }
+  .ways span:not(.px) { font-size: var(--s); color: var(--ink); overflow-wrap: anywhere; }
+  .ways em { font-style: normal; font-size: var(--s); color: var(--grey); line-height: 1.6; }
   .beliefs { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
   .beliefs li { padding-top: 16px; border-top: 1px solid var(--line); display: grid; gap: 6px; }
   .beliefs .px { width: 8px; height: 8px; border-radius: 2px; background: var(--blue); margin-bottom: 6px; }
@@ -87,6 +94,7 @@
     .hero h1 { font-size: 32px; }
     .section { padding-top: 96px; }
     .products, .beliefs { grid-template-columns: 1fr; }
+    .ways { grid-template-columns: 1fr 1fr; }
     .tile { height: 220px; }
   }
 </style>
@@ -100,7 +108,7 @@
       <a href="#about">关于</a>
       <a href="#products">产品</a>
       <a href="https://github.com/Nalu-Lab">GitHub</a>
-      <a class="pill" href="mailto:hello@nalu-lab.com">联系我们</a>
+      <a class="pill" href="#contact">联系我们</a>
       <a class="lang" href="/" lang="en">EN</a>
     </nav>
   </header>
@@ -112,7 +120,7 @@
       <p>智能体已经在替我们写代码、查资料、起草文稿。难的是它们周边的事：同时开好几个，要知道哪个在等你；你的智能体，还要能和别人的一起干活。Nalu Lab 做的就是这部分的工具。</p>
       <div class="hero-actions">
         <a class="pill" href="#products">看看我们做的东西</a>
-        <a class="text-link" href="mailto:hello@nalu-lab.com">联系我们</a>
+        <a class="text-link" href="#contact">联系我们</a>
       </div>
     </section>
 
@@ -155,11 +163,20 @@
         <li><span class="px"></span><h3>本地优先</h3><p>你的模型和密钥留在你自己的电脑上。我们的工具从不经手你的模型账号。</p></li>
       </ul>
     </section>
+    <section class="section" id="contact">
+      <h2>联系我们</h2>
+      <ul class="ways">
+        <li><a href="mailto:hello@nalu-lab.com"><span class="px"></span><strong>邮件</strong><span>hello@nalu-lab.com</span><em>什么事都可以：提问、反馈、合作。</em></a></li>
+        <li><a href="https://x.com/linyutai120479"><span class="px"></span><strong>X</strong><span>@linyutai120479</span><em>关注动态，也可以私信 Eddie。</em></a></li>
+        <li><a href="https://github.com/Nalu-Lab/shifu/issues"><span class="px"></span><strong>GitHub</strong><span>Nalu-Lab/shifu 的 Issues</span><em>报告问题，或者提想要的功能。</em></a></li>
+        <li><a href="https://yutailin.com"><span class="px"></span><strong>Eddie 的主页</strong><span>yutailin.com</span><em>Nalu Lab 背后的人。</em></a></li>
+      </ul>
+    </section>
   </main>
 
   <footer>
     <span>© 2026 Nalu Lab</span>
-    <span><a href="mailto:hello@nalu-lab.com">联系我们</a> · <a href="https://github.com/Nalu-Lab">GitHub</a> · <a href="https://yutailin.com">Eddie</a></span>
+    <span><a href="mailto:hello@nalu-lab.com">hello@nalu-lab.com</a> · <a href="https://github.com/Nalu-Lab">GitHub</a> · <a href="https://yutailin.com">Eddie</a></span>
   </footer>
 </div>
 <script>
