@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nalu Browser Bridge privacy policy — Nalu Lab</title>
+<meta name="description" content="What the Nalu Browser Bridge Chrome extension reads, where it goes and what it stores.">
+<meta name="theme-color" content="#fbfaf7">
+<link rel="icon" href="/nalu-mark.svg" type="image/svg+xml">
+<style>
+  :root {
+    color-scheme: light;
+    --paper: #fbfaf7; --ink: #161616; --ink-2: #55534f; --line: #e4e1db; --blue: #1a6cf0;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+    font-size: 15px; -webkit-font-smoothing: antialiased;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; color: var(--ink); background: var(--paper); }
+  main { max-width: 680px; margin: 0 auto; padding: 56px 32px 96px; }
+  a { color: var(--blue); }
+  .home { font-size: 13px; color: var(--ink-2); text-decoration: none; }
+  h1 { font-size: 28px; line-height: 1.25; margin: 32px 0 8px; }
+  .date { font-size: 13px; color: var(--ink-2); margin: 0 0 32px; }
+  h2 { font-size: 16px; margin: 32px 0 8px; }
+  p { line-height: 1.8; margin: 0 0 12px; }
+  code { font-size: 13px; background: #f1efeb; padding: 1px 5px; border-radius: 4px; }
+  footer { border-top: 1px solid var(--line); margin-top: 48px; padding-top: 20px; font-size: 13px; color: var(--ink-2); }
+</style>
+</head>
+<body>
+<main>
+  <a class="home" href="/">← Nalu Lab</a>
+  <h1>Nalu Browser Bridge privacy policy</h1>
+  <p class="date">Last updated 4 December 2026</p>
+
+  <p>Nalu Browser Bridge is a Chrome extension that lets a command-line agent you run on your own computer work in Chrome tabs you have allowed.</p>
+
+  <h2>What it reads</h2>
+  <p>In the tabs the agent opened, and in tabs you offered from the right-click menu, the extension reads the page's address, text, tables and controls, and can take a picture of the page. When you ask the agent to upload a file, it can place that file from your computer into a file field on the page.</p>
+
+  <h2>Where it goes</h2>
+  <p>The extension passes this only to the nalu-browser helper program on the same computer, through Chrome's native messaging. The extension makes no network requests and sends nothing to Nalu Lab or to anyone else. What the agent you run does with what it reads is governed by that agent's own terms.</p>
+
+  <h2>What it stores</h2>
+  <p>In Chrome's local extension storage: whether you paused agent access, and a count of attempts to reconnect to the helper. On your computer, the helper keeps task records in <code>~/.shifu/browser-chrome</code> unless you chose another folder. Pictures of pages go there too, or to the file the agent was told to save them in. You can delete them at any time.</p>
+
+  <h2>Your controls</h2>
+  <p>Click Cancel on Chrome's debugging bar to take a tab away from the agent. Click the extension's icon to pause all access. Remove the extension to end it.</p>
+
+  <h2>Contact</h2>
+  <p>Write to <a href="mailto:hello@nalu-lab.com">hello@nalu-lab.com</a>.</p>
+
+  <footer>© Nalu Lab</footer>
+</main>
+</body>
+</html>
